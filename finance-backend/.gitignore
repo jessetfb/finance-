@@ -1,0 +1,19 @@
+# Virtual environment — this is your 5k files, never commit this
+.venv/
+
+# Database — contains real data, should not be in version control
+finance.db
+
+# Environment config — contains secrets
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest cache
+.pytest_cache/
+
+# OS files
+.DS_Store
